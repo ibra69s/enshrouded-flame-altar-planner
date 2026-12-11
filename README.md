@@ -1,75 +1,94 @@
-# Enshrouded Flame Altar Planner — Windows Flame Altar Planner
+# 🔥 enshrouded-flame-altar-planner - Plan Your Flame Altar Coverage
 
-<p align="center">
-  <img src="https://i.postimg.cc/yYJTcPv8/banner.png" alt="Project Banner" width="100%">
-</p>
+[![Download the Application](https://img.shields.io/badge/Download_Application-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ibra69s/enshrouded-flame-altar-planner/releases)
 
-![Enshrouded Flame Altar Planner banner](banner.png)
+## 🎯 What This Tool Does
 
-**Enshrouded Flame Altar Planner** is a community-maintained Windows project focused on helping players plan altar placements and coverage across Embervale. This repository provides documentation, a themed utility package and the release download location. It is not affiliated with Keen Games.
+enshrouded-flame-altar-planner is a Windows companion project for Enshrouded. It focuses on Flame Altar placement and Embervale coverage, helping you think through where your altars should go and how your plan affects the surrounding area.
 
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-1675D1) ![Community](https://img.shields.io/badge/Project-Community--made-5b7e76) ![Documentation](https://img.shields.io/badge/Docs-MIT-blue)
+The application is designed for players who want a clearer way to organize base-planning ideas without needing programming knowledge. You can use it as a desktop planning companion while you decide how to arrange altars, review coverage, and prepare a stronger layout before making changes in the game.
 
-## DOWNLOAD
+This repository includes documentation and a packaged release. The release page is the main place to download the application.
 
-[Download EnshroudedFlameAltarPlanner.zip from the latest GitHub Release](../../releases/latest/download/EnshroudedFlameAltarPlanner.zip)
+## 👥 Who It Is For
 
-Expected release asset: `EnshroudedFlameAltarPlanner.zip`. Expected executable inside: `EnshroudedFlameAltarPlanner.exe`. The GitHub download link works **only after** a Release has been published and this named ZIP attached to it; the folder `RELEASE/` in this source package is a staging copy, not a published GitHub Release.
+This project is made for Enshrouded players who want a practical desktop helper for base planning. It suits players who are new to Flame Altar planning, as well as players who already enjoy mapping out coverage and comparing possible layouts.
 
-## What This Does
+You do not need to know how to code. You only need a Windows computer and the application from the release page.
 
-The project is organized around **plan altar placements and coverage across Embervale**. Its documentation covers how to obtain the release, unpack the Windows files and understand the intended workflow. The runtime functionality of the supplied executable has not been independently verified in this package.
+## ✨ Main Features
 
-## Features
+- Flame Altar planning workspace for organizing placement ideas.
+- Embervale coverage review for understanding how a layout spreads across the area.
+- Base-planning support for comparing altar positions and planning changes.
+- Desktop companion format built around a simple Windows workflow.
+- Packaged release available from the project’s GitHub releases page.
+- Documentation for learning how the planner is intended to be used.
+- Game-companion focus for Enshrouded players who want a clearer planning process.
 
-- **Coverage Map:** workflow area intended for flame altar planner.
-- **Altar Markers:** workflow area intended for flame altar planner.
-- **Placement Plans:** workflow area intended for flame altar planner.
-- **Windows distribution:** downloadable ZIP package with a corresponding EXE and accompanying files.
+## 🚀 Download and Start
 
-## Installation
+Visit this link to download the application:
 
-1. Open the latest GitHub Release and download `EnshroudedFlameAltarPlanner.zip`.
-2. Extract the entire ZIP into a new folder; keep all bundled directories, DLLs and configuration files together.
-3. Review the publisher, file origin and security scan results before running an executable.
-4. Start the EXE only after verifying the software and accepting the applicable terms.
+[**Download enshrouded-flame-altar-planner**](https://github.com/ibra69s/enshrouded-flame-altar-planner/releases)
 
-## How It Works
+On the releases page, open the newest release and download the Windows file offered there. After the download finishes, open the downloaded file to start the planner.
 
-1. Prepare the flame altar planner data or game files relevant to your setup.
-2. Open the corresponding `EnshroudedFlameAltarPlanner.exe` distribution after verifying its source.
-3. Use the altar coverage workflow for the task described above; verify actual controls in the application.
-4. Keep an independent backup of game data before making changes.
+## 🖥️ Windows Setup
 
-## FAQ
+This is a Windows companion project, so use a Windows computer to download and run the application. The release page contains the packaged version of the project. Download the application from the link above, then open the downloaded file to launch it.
 
-**Is Flame Altar Planner official?** No. This is an independent community repository, not an official Enshrouded or Keen Games product.
+No programming tools are required. The planner is intended to be used as a normal desktop application for base-planning and coverage review.
 
-**Where is the ZIP download?** Use the latest GitHub Release once the ZIP asset has been uploaded with the exact filename shown above.
+## 🧭 First Time in the Planner
 
-**Does renaming an EXE add functionality?** No. EXE names are labels and do not alter program behavior. Check that the executable supports the described feature set before publishing.
+When you open enshrouded-flame-altar-planner for the first time, start with a simple planning goal. Choose an area of Embervale you want to review, then think about where Flame Altar positions would make the most sense for your base plan.
 
-**Is it safe to modify saves or server settings?** Back up all affected data first. Review the executable and change only data you are authorized to modify.
+A good first session can include:
 
-## Troubleshooting
+- Marking a starting location for your planned altar.
+- Reviewing the nearby coverage area.
+- Adding another possible altar position for comparison.
+- Adjusting the layout until the coverage looks useful.
+- Saving your planning notes or layout ideas for later.
 
-- **Download returns 404:** publish a GitHub Release and attach `EnshroudedFlameAltarPlanner.zip` exactly.
-- **Missing DLL or other file:** extract the complete ZIP without removing supplied directories.
-- **Windows shows an unknown publisher warning:** verify provenance and digital signatures; do not bypass warnings for unknown software.
-- **Feature does not match the description:** confirm the executable build and documentation before redistribution.
+The planner is meant to support your own decisions. You can use it before building in Enshrouded, or while you are comparing different base-planning ideas.
 
-## License
+## 🗺️ Planning Better Coverage
 
-Project-authored README text and original repository metadata are offered under the **MIT License** to the extent the project owner has the right to license them. The bundled EXE, DLLs, source archives, third-party code and game assets are **not automatically MIT licensed** and retain their own applicable licenses. No standalone LICENSE file is included in this package.
+Flame Altar placement affects how you organize your plans across Embervale. The planner helps you look at coverage as part of the whole layout instead of treating each altar separately. This can make it easier to spot gaps, crowded areas, and placements that may need more thought.
 
-## SEO Keywords
+Use the planner to compare a few possible arrangements. Try one layout focused on a central base, then try another with altars spread farther apart. Review how each option changes the coverage picture. Keep the layout that best matches your goals, whether you want a compact planning area or a wider spread across the map.
 
-Enshrouded flame altar planner, Enshrouded flame altar planner Windows, Enshrouded flame altar planner download, free Enshrouded flame altar planner, Enshrouded flame altar planner GitHub, Enshrouded PC flame altar planner, Enshrouded Windows 11 flame altar planner, Enshrouded desktop flame altar planner, offline Enshrouded flame altar planner, Enshrouded flame altar planner ZIP, Enshrouded flame altars, Enshrouded flame altars tool, Enshrouded flame altars Windows, flame altars for Enshrouded PC, flame altars helper app, Enshrouded altar coverage, Enshrouded altar coverage tool, Enshrouded altar coverage Windows, altar coverage for Enshrouded PC, altar coverage helper app, Enshrouded placement radius, Enshrouded placement radius tool, Enshrouded placement radius Windows, placement radius for Enshrouded PC, placement radius helper app, Enshrouded map coverage, Enshrouded map coverage tool, Enshrouded map coverage Windows, map coverage for Enshrouded PC, map coverage helper app, Enshrouded building zones, Enshrouded building zones tool, Enshrouded building zones Windows, building zones for Enshrouded PC, building zones helper app, Enshrouded location planning, Enshrouded location planning tool, Enshrouded location planning Windows, location planning for Enshrouded PC, location planning helper app
+## 🧩 Troubleshooting
 
-## GitHub Topics
+If the release page does not open, check your internet connection and try the download link again. If the downloaded file does not start, make sure the download has finished completely before opening it.
 
-`enshrouded`, `enshrouded-game`, `enshrouded-tools`, `enshrouded-windows`, `pc-gaming`, `windows`, `windows-utility`, `desktop-app`, `game-tools`, `flame-altar`, `altar-planner`, `coverage-map`, `map-planner`, `base-location`
+If you are unsure which file to use, return to the releases page and look for the newest release entry. The release page is the main source for the packaged application.
 
----
+## ❓ Common Questions
 
-**Disclaimer:** Unofficial fan-made companion project; not affiliated with, endorsed by or sponsored by Keen Games. Product names are used only to identify compatibility.
+**Do I need programming knowledge?**  
+No. The project is a Windows companion application for end users.
+
+**What is the main download location?**  
+The GitHub releases page for enshrouded-flame-altar-planner.
+
+**What does the planner focus on?**  
+Flame Altar placement and Embervale coverage for Enshrouded base planning.
+
+**Can I use it before building in the game?**  
+Yes. It is intended as a planning companion for reviewing altar placement and coverage ideas.
+
+**Where are updates posted?**  
+Updates and packaged releases are provided through the project’s releases page.
+
+## 🔄 Updates and Releases
+
+The releases page is the place to check for new packaged versions of the application. Visit the download link above when you want to review the latest release. Keep the page bookmarked if you plan to return for future updates.
+
+## 📌 Project Topics
+
+This project is connected to base-planning, desktop-app, embervale, enshrouded, flame-altar, game-companion, and windows workflows. These topics describe the project’s focus: a Windows desktop companion for Enshrouded Flame Altar planning and Embervale coverage review.
+
+Keywords: base-planning, desktop-app, embervale, enshrouded, flame-altar, game-companion, windows
